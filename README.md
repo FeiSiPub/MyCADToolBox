@@ -33,10 +33,10 @@
 powershell.exe -NoProfile -STA -File ./scripts/Check-Import.ps1
 ```
 
-修改宿主分发时，可用两张临时图检查首次加载、实际执行次数和切图取消。[桌面宿主复验](https://github.com/FsLightning/MyCADToolBox/blob/integration/v1/checks/Drawings/README.md)
+修改宿主分发时，可用两张临时图检查首次加载、实际执行次数和切图取消。[桌面宿主复验](https://github.com/FeiSiPub/MyCADToolBox/blob/integration/v1/checks/Drawings/README.md)
 
 ## 开发与许可
 
-独立实现的 PR 以 `integration/v1` 为目标。每个 LSP 的支持路径、命令图标和旧个人方案导入在第二批跟踪。[第一批任务](https://github.com/FsLightning/MyCADToolBox/issues/1) · [第二批任务](https://github.com/FsLightning/MyCADToolBox/issues/2) · [V1 规划](https://github.com/FsLightning/MyCADToolBox/blob/integration/v1/docs/v1-plan.md)
+独立实现的 PR 以 `integration/v1` 为目标。每个 LSP 的支持路径、命令图标和旧个人方案导入在第二批跟踪。[第一批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/1) · [第二批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/2) · [V1 规划](https://github.com/FeiSiPub/MyCADToolBox/blob/integration/v1/docs/v1-plan.md)
 
 原创代码和样例按 [MIT 许可证](LICENSE) 分发。
