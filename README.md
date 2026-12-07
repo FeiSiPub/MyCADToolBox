@@ -41,10 +41,10 @@ MyCADToolBox 在管理器设计上参考了信·CAD（7Xin）组织插件和命�
 powershell.exe -NoProfile -STA -File ./scripts/Check-Import.ps1
 ```
 
-修改宿主分发时，可用两张临时图检查首次加载、实际执行次数和切图取消。[桌面宿主复验](https://github.com/FeiSiPub/MyCADToolBox/blob/integration/v1/checks/Drawings/README.md)
+修改宿主分发时，可用两张临时图检查首次加载、实际执行次数和切图取消。[桌面宿主复验](https://github.com/FeiSiPub/MyCADToolBox/blob/main/checks/Drawings/README.md)
 
 ## 开发与许可
 
-独立实现的 PR 以 `integration/v1` 为目标。每个 LSP 的支持路径、命令图标和旧个人方案导入在第二批跟踪。[第一批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/1) · [第二批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/2) · [V1 规划](https://github.com/FeiSiPub/MyCADToolBox/blob/integration/v1/docs/v1-plan.md)
+日常功能、修复和文档从 `main` 开短分支，完成后通过 PR 合回 `main`。小改动可由作者自审合并。代码改动在 PR 中记录相关验证，文档改动核对内容与链接。需要联合试用的较大改动可临时使用集成分支。每个 LSP 的支持路径、命令图标和旧个人方案导入在第二批跟踪。[第一批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/1) · [第二批任务](https://github.com/FeiSiPub/MyCADToolBox/issues/2) · [V1 规划](https://github.com/FeiSiPub/MyCADToolBox/blob/main/docs/v1-plan.md)
 
 原创代码和样例按 [MIT 许可证](LICENSE) 分发。
