@@ -1,6 +1,10 @@
 # MyCADToolBox · 我的工具箱
 
-在独立管理器里整理个人 LSP 和常用 CAD 命令，在 AutoCAD 图纸里点按钮执行。当前试用目标为 Windows x64、.NET Framework 4.8 和 AutoCAD 2020。管理器可在 CAD 关闭时使用。
+**简体中文** · [English](README.en.md)
+
+MyCADToolBox 是 AutoCAD 的个人命令工具箱。你可以把常用的 AutoCAD 命令、已安装插件的命令和自己的 AutoLISP 命令放进同一组，按绘图习惯命名和排序。从组旁的「＋」选择一个 LSP 文件，即可一次添加其中的多条命令。
+
+独立管理器负责整理命令，CAD 面板负责在当前图纸中执行。关闭 CAD 后仍可使用管理器。当前试用环境为 **Windows x64、AutoCAD 2020 和 .NET Framework 4.8**。
 
 ## 第一次试用
 

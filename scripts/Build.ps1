@@ -20,7 +20,7 @@ $plugin = Join-Path $root "src/MyCADToolBox.AutoCAD/bin/$Configuration/net48"
 $files = @(
     "$manager/MyCADToolBox.Manager.exe", "$manager/MyCADToolBox.Manager.exe.config",
     "$manager/MyCADToolBox.Core.dll", "$plugin/MyCADToolBox.AutoCAD.dll",
-    "$root/samples/TwoMarks.lsp", "$root/LICENSE", "$root/README.md"
+    "$root/samples/TwoMarks.lsp", "$root/LICENSE", "$root/README.md", "$root/README.en.md"
 )
 $packed = foreach ($file in $files) {
     Copy-Item -LiteralPath $file -Destination $folder -Force -PassThru
