@@ -1,0 +1,13 @@
+; MyCADToolBox sample. Counts and the TEXT markers belong to this drawing.
+(defun mctb-sample-mark (label row count)
+  (entmake (list '(0 . "TEXT") (cons 10 (list (* 12.0 count) row 0.0))
+                 '(40 . 2.5) (cons 1 (strcat label "-" (itoa count)))))
+  (princ (strcat "\nMyCADToolBox " label " #" (itoa count)))
+  (princ))
+(defun c:MCTBMARKA ()
+  (setq mctb-count-a (1+ (cond (mctb-count-a) (0))))
+  (mctb-sample-mark "A" 8.0 mctb-count-a))
+(defun c:MCTBMARKB ()
+  (setq mctb-count-b (1+ (cond (mctb-count-b) (0))))
+  (mctb-sample-mark "B" 0.0 mctb-count-b))
+(princ)

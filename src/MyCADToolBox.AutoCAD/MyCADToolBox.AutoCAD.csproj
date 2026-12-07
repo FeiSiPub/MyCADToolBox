@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UseWindowsForms>true</UseWindowsForms>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <AutoCADDir Condition="'$(AutoCADDir)' == ''">$(ProgramW6432)\Autodesk\AutoCAD 2020</AutoCADDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../MyCADToolBox.Core/MyCADToolBox.Core.csproj" />
+    <Reference Include="AcCoreMgd" HintPath="$(AutoCADDir)\AcCoreMgd.dll" Private="false" />
+    <Reference Include="AcDbMgd" HintPath="$(AutoCADDir)\AcDbMgd.dll" Private="false" />
+    <Reference Include="AcMgd" HintPath="$(AutoCADDir)\AcMgd.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="CheckHostReferences" BeforeTargets="ResolveAssemblyReferences" Condition="!Exists('$(AutoCADDir)\AcMgd.dll')">
+    <Error Text="未找到 AutoCAD 托管程序集。请使用 -AutoCADDir 指定 AutoCAD 2020 安装目录或兼容的 ObjectARX 引用目录。" />
+  </Target>
+</Project>
